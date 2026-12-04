@@ -70,6 +70,14 @@
     "tags": ["Finance", "Physics"],
     "abstract":"In this session, Hayden discussed the financial motivations driving the art market and explored how art can be leveraged for broader financial purposes, including money laundering and lowering tax obligations. Burak presented his research on the prospects of observing ultra-rare WZZ triboson processes, which he had previously presented at the APS.",
     "video_url": "https://youtu.be/zia85eaxTGI"
+  },
+   {
+    "title": "Session 11",
+    "date": "2026-12-03",
+    "duration": "36 min",
+    "tags": ["Biology", "Robotics"],
+    "abstract":"Luke explored the fascinating evolutionary history of whales, tracing their origins and transformations from ancient aquatic species, while Burak presented his buoy-mounted stabilization project using sliding mode and adaptive control in Simulink.",
+    "video_url": "https://youtu.be/lft7zLEK6XY"
   }
 ]
 
